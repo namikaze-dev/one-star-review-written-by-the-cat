@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
 """make.fun entry: One-Star Review, Written by the Cat.
 
-Writes one line to /output/entry.txt: a one-star review, in the voice
-of a house cat, of its owner's work-from-home setup (20 words).
+Writes one line to /output/entry.txt: a one-star review of the owner's
+work-from-home setup, written in the voice of a house cat who believes
+the apartment is hers and the human is merely a troublesome tenant.
+
+The grievances: her sunbeam spot was moved so the human could take
+"calls", and her food bowl is now called "a boundary" — as if any cat
+has ever respected a boundary. She still pays rent, in purrs.
 """
 
+# The cat's verdict on the human's work-from-home setup, in her own words:
+# sunbeam spot relocated, bowl renamed, rent still paid in purrs.
 TEXT = "One star. Human moved my sunbeam spot for 'calls' and calls my bowl 'a boundary.' I pay rent in purrs."
 
 
